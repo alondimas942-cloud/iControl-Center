@@ -4,5 +4,5 @@ git init
 git add .
 git commit -m "Initial commit"
 git branch -M main
-git remote add origin https://github.com/NAMA-PENGGUNA/NAMA-REPOSITORI.git
+git remote add origin https://github.com/freeNabil/Nabil-REPOSITORI.git
 git push -u origin main
